@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="640" fill="#f6f4ef"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#222">How to allow network access (approximate sketch, not a screenshot)</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="70" width="840" height="150" rx="10" fill="#fff" stroke="#bbb"/>
+  <text x="46" y="98" font-size="15" font-weight="bold" fill="#222">STEP 1: Go to claude.ai/code in a browser (not the phone app)</text>
+  <rect x="46" y="112" width="808" height="40" rx="6" fill="#ececec" stroke="#bbb"/>
+  <text x="60" y="137" font-size="14" fill="#444">Session title (top bar)</text>
+  <rect x="560" y="118" width="280" height="28" rx="14" fill="#d9a441"/>
+  <text x="575" y="137" font-size="13" fill="#222">☁  Cloud environment name  ▾</text>
+  <text x="46" y="185" font-size="13" fill="#444">Click the cloud environment name in the top bar of this session.</text>
+  <text x="46" y="205" font-size="13" fill="#444">If you see it, go to step 2. If not, tell me what the top bar shows.</text>
+
+  <!-- Step 2 -->
+  <rect x="30" y="235" width="840" height="130" rx="10" fill="#fff" stroke="#bbb"/>
+  <text x="46" y="263" font-size="15" font-weight="bold" fill="#222">STEP 2: In the menu that opens, click "Edit"</text>
+  <rect x="46" y="277" width="260" height="70" rx="6" fill="#ececec" stroke="#bbb"/>
+  <text x="60" y="300" font-size="13" fill="#444">Environment name</text>
+  <rect x="60" y="310" width="70" height="26" rx="5" fill="#d9a441"/>
+  <text x="80" y="328" font-size="13" fill="#222">Edit</text>
+
+  <!-- Step 3 -->
+  <rect x="30" y="380" width="840" height="240" rx="10" fill="#fff" stroke="#bbb"/>
+  <text x="46" y="408" font-size="15" font-weight="bold" fill="#222">STEP 3: Under "Network access", choose one, then Save</text>
+  <rect x="46" y="422" width="390" height="80" rx="6" fill="#eef6ea" stroke="#8ab37a"/>
+  <text x="60" y="446" font-size="14" font-weight="bold" fill="#222">Easiest: a broader access level</text>
+  <text x="60" y="468" font-size="13" fill="#444">Any host works, including your clips.</text>
+  <rect x="460" y="422" width="394" height="130" rx="6" fill="#fdf5e4" stroke="#d9a441"/>
+  <text x="474" y="446" font-size="14" font-weight="bold" fill="#222">Narrowest: Limited + Allowed domains</text>
+  <text x="474" y="468" font-size="13" fill="#444">Add this host to the Allowed domains box:</text>
+  <rect x="474" y="478" width="366" height="26" rx="4" fill="#fff" stroke="#999"/>
+  <text x="484" y="496" font-size="13" font-family="monospace" fill="#222">dnznrvs05pmza.cloudfront.net</text>
+  <text x="474" y="528" font-size="13" fill="#444">Keep "Allow package managers" ticked.</text>
+  <text x="46" y="590" font-size="13" fill="#444">Then start a new session on this repo and tell me to continue. Settings may not apply to a running session.</text>
+</svg>
